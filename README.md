@@ -10,22 +10,25 @@ So now I'm learning systems from the ground up, mostly in **Go**. I like that it
 
 ## Things I've built
 
-### 👕 [liveVTON](https://github.com/dheeraj2309/liveVTON)
-**What if you could try on clothes without a changing room?**
-You give it a photo, and it shows you wearing something new. It also suggests outfits, and you can refine them until you find one you like. Built as a team of three, on top of the open-source DM-VTON model and a CLIP model fine-tuned for fashion.
+### 📒 [Double-entry ledger](https://github.com/dheeraj2309/golang/tree/HEAD/doubleLedger)
+**What happens when hundreds of transfers hit the same accounts at once?**
+If you're careless, balances drift and money appears out of nowhere. This ledger, built with Go and PostgreSQL, records every transfer twice: once where the money leaves and once where it arrives. Accounts are always locked in the same order so transfers don't deadlock, and the database itself refuses any transaction that doesn't add up to zero. If a request gets sent twice, the money still moves only once.
+
+### ⚡ [Concurrent log processor](https://github.com/dheeraj2309/golang/tree/HEAD/concurrentFileProcessing)
+**10 million log lines in about 3.5 seconds.**
+Reading a huge file on a single thread leaves most of your CPU idle. Here, one goroutine streams the file, a team of workers processes the lines in parallel, and a single collector adds up the results. Because only the collector touches the totals, there's no need for locks.
 
 ### 🧠 [RepoAI-MCP](https://github.com/dheeraj2309/RepoAI-MCP)
 **AI assistants are great at code, until your project gets big.**
 Pasting files into a chat gets old quickly. This tool lets an assistant search a Python project by meaning and fetch only the parts it needs. Change one function, and it re-reads only that function.
 
+### 👕 [liveVTON](https://github.com/dheeraj2309/liveVTON)
+**What if you could try on clothes without a changing room?**
+You give it a photo, and it shows you wearing something new. It also suggests outfits, and you can refine them until you find one you like. Built as a team of three, on top of the open-source DM-VTON model and a CLIP model fine-tuned for fashion.
+
 ### 🏃 [runTracker](https://github.com/dheeraj2309/runTracker) · [try it live](https://run-tracker-taupe.vercel.app)
 **A running app that expects things to go wrong.**
 GPS jumps around, tunnels cut the signal and browsers crash halfway through a run. Most of the work went into handling those moments, so your distance stays honest and your run is still there when you come back.
-
-### 🐹 [golang](https://github.com/dheeraj2309/golang)
-**My Go journey, one project at a time.**
-It starts with a to-do list and gets steadily harder: a URL shortener, login middleware, a log processor that gets through 10 million lines in a few seconds, and a money ledger that has to stay correct when hundreds of transfers hit it together. I write down what I learn in each one, so it doubles as a set of notes.
-
 
 ## Where I am right now
 
