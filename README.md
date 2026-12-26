@@ -49,9 +49,17 @@ GPS jumps around, tunnels cut the signal and browsers crash halfway through a ru
 
 # What I work with
 
-**Languages:** Go, Python, C++, TypeScript, SQL<br>
-**Machine learning:** PyTorch, TensorFlow, OpenCV, MediaPipe<br>
-**Backend and web:** PostgreSQL, React, Next.js
+### Languages
+
+<img src="https://skillicons.dev/icons?i=go,py,cpp,ts" alt="Go, Python, C++, TypeScript" height="48">
+
+### Machine learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="PyTorch, TensorFlow, OpenCV" height="48">
+
+### Backend and web
+
+<img src="https://skillicons.dev/icons?i=postgres,react,nextjs" alt="PostgreSQL, React, Next.js" height="48">
 
 # Let's talk
 
